@@ -1,11 +1,9 @@
-# Small tools for messy spreadsheets
+I make small tools you can keep as a single HTML file.
 
-**[Try RowLens](https://wll4188.github.io/RowLens/)** · [Source](https://github.com/wll4188/RowLens) · [Offline download](https://github.com/wll4188/RowLens/releases/latest/download/index.html)
+[**almostgrep**](https://github.com/wll4188/almostgrep) finds lines by meaning. Search the [night train notes](https://wll4188.github.io/almostgrep/) for `luggage`. The line you want says `suitcases`.
 
-One order, two products. How do you compare yesterday’s export with today’s when the rows have moved?
+[**teachbyline**](https://github.com/wll4188/teachbyline) turns a few labeled examples into a JavaScript classifier. Try adding an Events label to the [record shop inbox](https://wll4188.github.io/teachbyline/).
 
-Paste both tables into RowLens and match by **Order, SKU**. Try removing **SKU** from the sample key to see how it catches ambiguous matches.
+[**prefix-peek**](https://github.com/wll4188/prefix-peek) shows where two LLM requests first differ. In [this example](https://wll4188.github.io/prefix-peek/), two tools traded places.
 
-[![RowLens comparison example](https://raw.githubusercontent.com/wll4188/RowLens/main/preview.png)](https://wll4188.github.io/RowLens/)
-
-**中文** · 两版表格顺序乱了？复制两块数据，用「订单号, 商品编码」匹配，直接查看新增、删除和修改。也可以下载单个 HTML 文件离线运行。
+[**RowLens**](https://github.com/wll4188/RowLens) compares [two spreadsheet selections](https://wll4188.github.io/RowLens/) even if someone sorted the rows.
